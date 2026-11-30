@@ -24,6 +24,7 @@ int main()
         dup2(outputFile, STDOUT_FILENO); // replace standard out with the outputFile.
         dup2(outputFile, STDERR_FILENO); // replace standard error with the outputFile.
 
+        std::cout << "This output does not go to the console" << std::endl;
         // Because this doesn't run in the parent process, the parent's output still goes to
         // the console (standard out).
 
